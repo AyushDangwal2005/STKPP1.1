@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+yfinance
+nsc
+requests
+google-generativeai
+transformers
+torch
+python-dotenv
+pydantic
